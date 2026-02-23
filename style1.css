@@ -1,0 +1,35 @@
+@charset "utf-8";
+@import url("style2.css");
+html{
+	direction: rtl;
+}
+
+h1{
+	color: blue;
+	font-size: 4em;
+}
+p{
+	font-size: 2em;
+}
+h2{ 
+	font-size: 3em;
+}
+.text1{
+	color: brown;
+	
+}
+#t1{
+	color:cadetblue;
+}
+img{ 
+	width: 500px;
+	height: auto;
+	outline: solid 2px Black;
+}
+body{
+	padding-left: 100px;
+	padding-right: 100px;
+}
+
+
+
